@@ -13,6 +13,7 @@ Format: what happened, then the rule for next time.
 - You gave me your own text for the write-up cells and said not to change any words. Rule: paste it exactly, never reword or fix it, keep it when I rebuild the notebook, and raise any concern in my reply.
 - You want short, precise chat replies. Rule: a few lines: what changed, why, and the effect on results. Flag only real problems.
 - You want exact percentages from the data, not loose phrases like "about 1%". Rule: write the real numbers, or print them from the data.
+- You want one look for every figure (formatting pass): one palette, solid group lines, one dashed overall line named "All full-time workers", dots at labeled years, y 0 to 120, 16:9, slide copies without the overall title. Rule: follow the Figure format section in CLAUDE.md for every new figure.
 
 ## Code errors and causes
 
@@ -20,3 +21,5 @@ Format: what happened, then the rule for next time.
 - My check cell left out `educ5`, `marst3`, `occ6`, and `child_u5`, so their codes never printed. Rule: before I hand over a check cell, list every column the planned tables use and cover all of them.
 - An edit script of mine failed (its text did not match), but the next line committed anyway, so a commit went out without that change. Rule: put `&&` right after the edit script (`python3 - <<'EOF' && git add ...`), because `set -e` did not stop it either, and run `git pull` and read `git log` right before I push, because another run can commit in between. It happened twice.
 - I split a chart title with `\n` in my notebook builder but wrote one backslash, so the generated cell had a broken string. Rule: after changing a cell string in the builder, compile the generated cell (`ast.parse`) before testing.
+- Figures looked fine on my sandbox font but Colab uses DejaVu Sans, which is wider. Rule: test layout with `font.family = DejaVu Sans`, and check text off the canvas and text overlap by code, not only by eye.
+- `tight_layout(rect=...)` added its own space for `suptitle`, which left a big gap under the title. Rule: draw overall titles with `fig.text` and set the layout rect myself.
