@@ -17,6 +17,7 @@ Format: what happened, then the rule for next time.
 - You want slide copies with no empty band where the title was. Rule: `save_figure` moves the plot area up before saving the slide copy, then restores it.
 - You moved Figure 3 from five panels to one panel like Figure 4. Rule: when you ask for a figure to copy another, reuse that cell's layout and helpers.
 - You moved Figure 4 from a line chart to a dot plot of two pooled periods, with a new Table 4b. Rule: when a figure changes to pooled periods, add the pooled table first, print it, and plot exactly that table.
+- You gave me your own peer review response paragraph and said not to change any word, punctuation or dash. Rule: paste it exactly (the en dashes and the ellipsis stay), verify it matches by code, and raise any concern in my reply.
 
 ## Code errors and causes
 
