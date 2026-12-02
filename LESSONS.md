@@ -14,6 +14,7 @@ Format: what happened, then the rule for next time.
 - You want short, precise chat replies. Rule: a few lines: what changed, why, and the effect on results. Flag only real problems.
 - You want exact percentages from the data, not loose phrases like "about 1%". Rule: write the real numbers, or print them from the data.
 - You want one look for every figure (formatting pass): one palette, solid group lines, one dashed overall line named "All full-time workers", dots at labeled years, y 0 to 120, 16:9, slide copies without the overall title. Rule: follow the Figure format section in CLAUDE.md for every new figure.
+- You want slide copies with no empty band where the title was. Rule: `save_figure` moves the plot area up before saving the slide copy, then restores it.
 
 ## Code errors and causes
 
