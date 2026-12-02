@@ -18,6 +18,7 @@ Format: what happened, then the rule for next time.
 - You moved Figure 3 from five panels to one panel like Figure 4. Rule: when you ask for a figure to copy another, reuse that cell's layout and helpers.
 - You moved Figure 4 from a line chart to a dot plot of two pooled periods, with a new Table 4b. Rule: when a figure changes to pooled periods, add the pooled table first, print it, and plot exactly that table.
 - You gave me your own peer review response paragraph and said not to change any word, punctuation or dash. Rule: paste it exactly (the en dashes and the ellipsis stay), verify it matches by code, and raise any concern in my reply.
+- You replaced all ten write-ups with new text (each starts with a Question: line) and changed the metro row in the Setup table. Rule: only change write-up words when you hand me new text, paste it exactly, and check by code that each cell matches.
 
 ## Code errors and causes
 
