@@ -16,6 +16,7 @@ Format: what happened, then the rule for next time.
 - You want one look for every figure (formatting pass): one palette, solid group lines, one dashed overall line named "All full-time workers", dots at labeled years, y 0 to 120, 16:9, slide copies without the overall title. Rule: follow the Figure format section in CLAUDE.md for every new figure.
 - You want slide copies with no empty band where the title was. Rule: `save_figure` moves the plot area up before saving the slide copy, then restores it.
 - You moved Figure 3 from five panels to one panel like Figure 4. Rule: when you ask for a figure to copy another, reuse that cell's layout and helpers.
+- You moved Figure 4 from a line chart to a dot plot of two pooled periods, with a new Table 4b. Rule: when a figure changes to pooled periods, add the pooled table first, print it, and plot exactly that table.
 
 ## Code errors and causes
 
