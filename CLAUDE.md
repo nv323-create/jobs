@@ -7,6 +7,7 @@
 - The data is CPS ASEC from IPUMS.
 - The analysis lives in a Python notebook (.ipynb).
 - The notebook runs in Google Colab.
+- `presentation_extras.ipynb` holds extra tables for the presentation. It copies the setup, label, trim cutoff, `wmean`, `wquantile` and `gap_by` cells from `analysis.ipynb`, so `kept_ft` is the same. Do not change `analysis.ipynb` for it, and keep the copied cells in step if the originals change.
 
 ## Project
 - Question: How much has the gender wage gap closed in the US since 1976, and for whom?
@@ -75,6 +76,9 @@ Figure 2 (right after Table 2): one figure with two side-by-side panels that plo
 - Look: the setup cell sets `font.size` 14, `axes.titlesize` 16, `axes.labelsize` 16, tick label sizes 14, `legend.fontsize` 14, white `figure.facecolor` and `savefig.dpi` 300. Every figure is 16:9, `figsize=(13.33, 7.5)`, saved without `bbox_inches="tight"`. Source notes are fontsize 11, drawn at the bottom of the canvas, and start "Source: CPS ASEC 1977-2026 via IPUMS (income years 1976-2025),". The numbers inside Figure 8's bars have no % sign (the axis says %), so they fit inside the segments, and only segments of 8% or more get a number.
 - Slide copies: `save_figure(fig, file_name, title)` saves each figure to My Drive and a copy to `/content/drive/My Drive/slides/` (the folder is created if missing) with the same file name. The slide copy hides only the overall figure title, and `save_figure` moves the plot area (and a figure legend above the panels) up to fill the freed band, then puts everything back.
 - Helpers are in the "Figure style" cell: `draw_line`, `style_axes`, `pct_axis`, `save_figure` and the palette lists.
+
+### Presentation extras (`presentation_extras.ipynb`)
+Table X1: women's hourly wage as % of men's by marital status and children, pooled for 1976-1980 and 2021-2025 like Table 8b. `family_label` has four groups, built in the notebook from `marst3_label` and `nchild_cat_label` (the same labels as Tables 6 and 7): "Married, no children", "Married, with children", "Not married, no children", "Not married, with children". Not married means previously married or never married. With children means 1, 2 or 3+. A row missing either part has no `family_label`. The table uses `gap_by` (the notebook swaps the period name into the `year` column of `kept_ft` for the call, then puts the yearly table back), so each period is pooled and each person counts by `asecwt`. Rows are in the order above, then a "Change (pp)" column (2021-2025 minus 1976-1980) and an "All full-time workers" row. The title is "Table X1. Women's hourly wage as % of men's by marital status and children, US full-time workers, income years 1976-1980 and 2021-2025". Under it, print the unweighted counts, the smallest count in any cell, and how many rows were left out. No chart yet.
 
 ### Columns in the data
 The file has 85 columns and 3,763,273 rows, with all 50 income years present (55,270 to 101,128 rows a year). "Clear" means the meaning is settled. "Check" means something is still unknown, so do not rely on it until it is fixed. Codes were printed in Colab on 2026-11-05.
