@@ -82,6 +82,8 @@ Table X1: women's hourly wage as % of men's by marital status and children, pool
 
 Table X1b (right after Table X1): the same as Table X1, but only full-time workers aged 25-44 (`agegrp_label` is 25-34 or 35-44, the Table 3 groups). Same periods, layout, counts and smallest-count check. The trim cutoffs still come from all workers of all ages, because the age filter is applied after `kept_ft` is built. The "All full-time workers" row is all full-time workers aged 25-44. The title is "Table X1b. Women's hourly wage as % of men's by marital status and children, US full-time workers aged 25-44, income years 1976-1980 and 2021-2025". No chart yet.
 
+Table X2 (right after Table X1b): education by age, one grid per period, pooled like Table 8b (`kept_ft`, same cutoffs, `asecwt`). Rows are the four education groups (`educ4_label`, in education order) and columns are the five age groups (`agegrp_label`, youngest first). Each cell is women's weighted mean hourly wage as % of men's in that same education and age group. The titles are "Table X2a. Women's hourly wage as % of men's by education and age, US full-time workers, income years 1976-1980" and the same with "2021-2025" for X2b. Print each grid with 1 decimal. Under each, print the unweighted number of women and of men in every cell, then flag every cell with fewer than 200 women or fewer than 200 men (count and list), and print how many rows were left out for a missing education or age group. No chart yet.
+
 ### Columns in the data
 The file has 85 columns and 3,763,273 rows, with all 50 income years present (55,270 to 101,128 rows a year). "Clear" means the meaning is settled. "Check" means something is still unknown, so do not rely on it until it is fixed. Codes were printed in Colab on 2026-11-05.
 
